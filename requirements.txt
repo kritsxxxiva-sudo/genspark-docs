@@ -1,0 +1,16 @@
+# Thai Jazz Music Analysis Web Application
+# Core dependencies with compatible versions
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.0.0
+scipy>=1.11.0
+networkx>=3.0
+joblib>=1.3.0
+
+# Data processing
+python-multipart>=0.0.6
