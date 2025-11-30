@@ -1,0 +1,212 @@
+[
+  {
+    "concept": "jazz orchestra",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: jazz orchestra",
+    "page_reference": "page_1"
+  },
+  {
+    "concept": "jazz orchestra",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: jazz orchestra",
+    "page_reference": "page_3"
+  },
+  {
+    "concept": "hybridization",
+    "category": "methodology",
+    "cultural_origin": "hybrid",
+    "description": "Hybridization technique: hybridization",
+    "page_reference": "page_3"
+  },
+  {
+    "concept": "cross-cultural",
+    "category": "methodology",
+    "cultural_origin": "hybrid",
+    "description": "Hybridization technique: cross-cultural",
+    "page_reference": "page_3"
+  },
+  {
+    "concept": "integration",
+    "category": "methodology",
+    "cultural_origin": "hybrid",
+    "description": "Hybridization technique: integration",
+    "page_reference": "page_3"
+  },
+  {
+    "concept": "jazz orchestra",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: jazz orchestra",
+    "page_reference": "page_4"
+  },
+  {
+    "concept": "jazz orchestra",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: jazz orchestra",
+    "page_reference": "page_6"
+  },
+  {
+    "concept": "cross-cultural",
+    "category": "methodology",
+    "cultural_origin": "hybrid",
+    "description": "Hybridization technique: cross-cultural",
+    "page_reference": "page_6"
+  },
+  {
+    "concept": "khaen",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: khaen",
+    "page_reference": "page_7"
+  },
+  {
+    "concept": "phin",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: phin",
+    "page_reference": "page_7"
+  },
+  {
+    "concept": "sueng",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: sueng",
+    "page_reference": "page_7"
+  },
+  {
+    "concept": "pi",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: pi",
+    "page_reference": "page_7"
+  },
+  {
+    "concept": "solo",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: solo",
+    "page_reference": "page_7"
+  },
+  {
+    "concept": "jazz orchestra",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: jazz orchestra",
+    "page_reference": "page_8"
+  },
+  {
+    "concept": "khaen",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: khaen",
+    "page_reference": "page_9"
+  },
+  {
+    "concept": "pi",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: pi",
+    "page_reference": "page_9"
+  },
+  {
+    "concept": "arrangement",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: arrangement",
+    "page_reference": "page_9"
+  },
+  {
+    "concept": "pi",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: pi",
+    "page_reference": "page_10"
+  },
+  {
+    "concept": "improvisation",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: improvisation",
+    "page_reference": "page_10"
+  },
+  {
+    "concept": "arrangement",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: arrangement",
+    "page_reference": "page_10"
+  },
+  {
+    "concept": "khaen",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: khaen",
+    "page_reference": "page_11"
+  },
+  {
+    "concept": "phin",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: phin",
+    "page_reference": "page_11"
+  },
+  {
+    "concept": "solo",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: solo",
+    "page_reference": "page_11"
+  },
+  {
+    "concept": "adaptation",
+    "category": "methodology",
+    "cultural_origin": "hybrid",
+    "description": "Hybridization technique: adaptation",
+    "page_reference": "page_11"
+  },
+  {
+    "concept": "sueng",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: sueng",
+    "page_reference": "page_12"
+  },
+  {
+    "concept": "improvisation",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: improvisation",
+    "page_reference": "page_13"
+  },
+  {
+    "concept": "arrangement",
+    "category": "technique/style",
+    "cultural_origin": "jazz",
+    "description": "Jazz musical element: arrangement",
+    "page_reference": "page_13"
+  },
+  {
+    "concept": "piphat",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: piphat",
+    "page_reference": "page_15"
+  },
+  {
+    "concept": "phin",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: phin",
+    "page_reference": "page_15"
+  },
+  {
+    "concept": "pi",
+    "category": "instrument/cultural",
+    "cultural_origin": "thai",
+    "description": "Thai traditional musical element: pi",
+    "page_reference": "page_15"
+  }
+]

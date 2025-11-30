@@ -1,0 +1,107 @@
+note_id,pitch,duration,timing,dynamics,tempo,key_signature,time_signature,instrument,category,source_chapter,source_page,note_type,cultural_context,fusion_characteristics,thai_element,jazz_element,rhythmic_pattern
+thai_traditional_0_0,C,1.0,0.0,mf,72,LAI_TEAY_KLONG,4/4,ranad,traditional_dominant,Chapter 3,45,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_0_1,D,0.5,0.5,p,72,LAI_TEAY_KLONG,4/4,ranad,traditional_dominant,Chapter 3,45,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_0_2,E,0.5,1.0,p,72,LAI_TEAY_KLONG,4/4,ranad,traditional_dominant,Chapter 3,45,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_0_3,F#,0.5,1.5,p,72,LAI_TEAY_KLONG,4/4,ranad,traditional_dominant,Chapter 3,45,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_1_0,C,1.0,0.0,mf,72,LAI_THANG_YAO,4/4,ranad,traditional_dominant,Chapter 3,50,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_1_1,D,0.5,0.5,p,72,LAI_THANG_YAO,4/4,ranad,traditional_dominant,Chapter 3,50,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_1_2,E,0.5,1.0,p,72,LAI_THANG_YAO,4/4,ranad,traditional_dominant,Chapter 3,50,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_1_3,F,0.5,1.5,p,72,LAI_THANG_YAO,4/4,ranad,traditional_dominant,Chapter 3,50,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_2_0,C,1.0,0.0,mf,72,LAI_THANG_SAN,4/4,pi_nai,traditional_dominant,Chapter 3,55,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_2_1,D,0.5,0.5,p,72,LAI_THANG_SAN,4/4,pi_nai,traditional_dominant,Chapter 3,55,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_2_2,E,0.5,1.0,p,72,LAI_THANG_SAN,4/4,pi_nai,traditional_dominant,Chapter 3,55,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_2_3,F#,0.5,1.5,p,72,LAI_THANG_SAN,4/4,pi_nai,traditional_dominant,Chapter 3,55,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_3_0,C,1.0,0.0,mf,72,LAI_SE,4/4,pi_nai,traditional_dominant,Chapter 3,60,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_3_1,D,0.5,0.5,p,72,LAI_SE,4/4,pi_nai,traditional_dominant,Chapter 3,60,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_3_2,Eb,0.5,1.0,p,72,LAI_SE,4/4,pi_nai,traditional_dominant,Chapter 3,60,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_3_3,F,0.5,1.5,p,72,LAI_SE,4/4,pi_nai,traditional_dominant,Chapter 3,60,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHING_PATTERN
+thai_traditional_4_0,C,1.0,0.0,mf,72,LAI_YAI,4/4,pi_nai,traditional_dominant,Chapter 3,65,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_4_1,D,0.5,0.5,p,72,LAI_YAI,4/4,pi_nai,traditional_dominant,Chapter 3,65,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_4_2,E,0.5,1.0,p,72,LAI_YAI,4/4,pi_nai,traditional_dominant,Chapter 3,65,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_traditional_4_3,F#,0.5,1.5,p,72,LAI_YAI,4/4,pi_nai,traditional_dominant,Chapter 3,65,original,Traditional Thai classical music,Pure traditional melody,Luk khong,,CHAN_SLOW
+thai_luk_tok_0_0,E,0.75,0.0,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_0_1,F#,0.75,0.75,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_0_2,G,0.75,1.5,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_0_3,A,0.75,2.25,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_1_0,E,0.75,0.0,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_1_1,F#,0.75,0.75,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_1_2,G,0.75,1.5,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_1_3,A,0.75,2.25,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_2_0,E,0.75,0.0,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_2_1,F#,0.75,0.75,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_2_2,G,0.75,1.5,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+thai_luk_tok_2_3,A,0.75,2.25,mp,80,LAI_TEAY_KLONG,4/4,ching,traditional_dominant,Chapter 3,52,original,Target notes in Thai melodic structure,Pure traditional target pitches,Luk tok,,NATHAP_PROPKAI
+jazz_bebop_0_0,C,0.5,0.0,mf,120,MAJOR,4/4,saxophone,jazz_dominant,Chapter 7,320,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_0_1,D,0.33,0.33,mf,120,MAJOR,4/4,saxophone,jazz_dominant,Chapter 7,320,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_0_2,E,0.5,0.66,f,120,MAJOR,4/4,saxophone,jazz_dominant,Chapter 7,320,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_0_3,F,0.33,0.99,mf,120,MAJOR,4/4,saxophone,jazz_dominant,Chapter 7,320,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_0_4,G,0.5,1.32,mf,120,MAJOR,4/4,saxophone,jazz_dominant,Chapter 7,320,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_0_5,A,0.33,1.6500000000000001,mf,120,MAJOR,4/4,saxophone,jazz_dominant,Chapter 7,320,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_1_0,C,0.5,0.0,mf,120,MINOR,4/4,trumpet,jazz_dominant,Chapter 7,330,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_1_1,D,0.33,0.33,mf,120,MINOR,4/4,trumpet,jazz_dominant,Chapter 7,330,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_1_2,Eb,0.5,0.66,f,120,MINOR,4/4,trumpet,jazz_dominant,Chapter 7,330,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_1_3,F,0.33,0.99,mf,120,MINOR,4/4,trumpet,jazz_dominant,Chapter 7,330,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_1_4,G,0.5,1.32,mf,120,MINOR,4/4,trumpet,jazz_dominant,Chapter 7,330,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_1_5,Ab,0.33,1.6500000000000001,mf,120,MINOR,4/4,trumpet,jazz_dominant,Chapter 7,330,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_2_0,C,0.5,0.0,mf,120,DORIAN,4/4,trumpet,jazz_dominant,Chapter 7,340,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_2_1,D,0.33,0.33,mf,120,DORIAN,4/4,trumpet,jazz_dominant,Chapter 7,340,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_2_2,Eb,0.5,0.66,f,120,DORIAN,4/4,trumpet,jazz_dominant,Chapter 7,340,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_2_3,F,0.33,0.99,mf,120,DORIAN,4/4,trumpet,jazz_dominant,Chapter 7,340,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_2_4,G,0.5,1.32,mf,120,DORIAN,4/4,trumpet,jazz_dominant,Chapter 7,340,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_bebop_2_5,A,0.33,1.6500000000000001,mf,120,DORIAN,4/4,trumpet,jazz_dominant,Chapter 7,340,original,Modern jazz improvisation,Pure jazz bebop language,,Bebop improvisation,SWING_PATTERN
+jazz_modal_0_0,C,1.0,0.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_0_1,D,1.0,1.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_0_2,E,1.0,2.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_0_3,F#,1.0,3.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_0_4,G,1.0,4.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_0_5,A,1.0,5.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_0_6,B,1.0,6.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_0,C,1.0,0.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_1,D,1.0,1.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_2,E,1.0,2.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_3,F#,1.0,3.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_4,G,1.0,4.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_5,A,1.0,5.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+jazz_modal_1_6,B,1.0,6.0,mp,88,LYDIAN,4/4,piano,jazz_dominant,Chapter 7,340,original,Modal jazz approach,Pure modal jazz harmony,,Modal improvisation,CHAN_MEDIUM
+fusion_0_0,C,0.75,0.0,mf,96,LAI_TEAY_KLONG_MAJOR,4/4,jazz_orchestra,balanced_fusion,Chapter 7,400,adapted,Thai-Jazz fusion in Buang-Suang,Thai LAI_TEAY_KLONG mode with jazz MAJOR harmony,LAI_TEAY_KLONG,MAJOR,SWING_PATTERN
+fusion_0_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG_MAJOR,4/4,jazz_orchestra,balanced_fusion,Chapter 7,400,adapted,Thai-Jazz fusion in Buang-Suang,Thai LAI_TEAY_KLONG mode with jazz MAJOR harmony,LAI_TEAY_KLONG,MAJOR,SWING_PATTERN
+fusion_0_2,E,0.75,1.0,mf,96,LAI_TEAY_KLONG_MAJOR,4/4,jazz_orchestra,balanced_fusion,Chapter 7,400,adapted,Thai-Jazz fusion in Buang-Suang,Thai LAI_TEAY_KLONG mode with jazz MAJOR harmony,LAI_TEAY_KLONG,MAJOR,SWING_PATTERN
+fusion_0_3,F,0.5,1.5,mf,96,LAI_TEAY_KLONG_MAJOR,4/4,jazz_orchestra,balanced_fusion,Chapter 7,400,adapted,Thai-Jazz fusion in Buang-Suang,Thai LAI_TEAY_KLONG mode with jazz MAJOR harmony,LAI_TEAY_KLONG,MAJOR,SWING_PATTERN
+fusion_0_4,G,0.75,2.0,mf,96,LAI_TEAY_KLONG_MAJOR,4/4,jazz_orchestra,balanced_fusion,Chapter 7,400,adapted,Thai-Jazz fusion in Buang-Suang,Thai LAI_TEAY_KLONG mode with jazz MAJOR harmony,LAI_TEAY_KLONG,MAJOR,SWING_PATTERN
+fusion_1_0,C,0.75,0.0,mf,96,LAI_SE_DORIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,415,adapted,Thai-Jazz fusion in Mekong,Thai LAI_SE mode with jazz DORIAN harmony,LAI_SE,DORIAN,CHING_PATTERN
+fusion_1_1,D,0.5,0.5,mf,96,LAI_SE_DORIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,415,adapted,Thai-Jazz fusion in Mekong,Thai LAI_SE mode with jazz DORIAN harmony,LAI_SE,DORIAN,CHING_PATTERN
+fusion_1_2,Eb,0.75,1.0,mf,96,LAI_SE_DORIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,415,adapted,Thai-Jazz fusion in Mekong,Thai LAI_SE mode with jazz DORIAN harmony,LAI_SE,DORIAN,CHING_PATTERN
+fusion_1_3,F,0.5,1.5,mf,96,LAI_SE_DORIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,415,adapted,Thai-Jazz fusion in Mekong,Thai LAI_SE mode with jazz DORIAN harmony,LAI_SE,DORIAN,CHING_PATTERN
+fusion_1_4,G,0.75,2.0,mf,96,LAI_SE_DORIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,415,adapted,Thai-Jazz fusion in Mekong,Thai LAI_SE mode with jazz DORIAN harmony,LAI_SE,DORIAN,CHING_PATTERN
+fusion_2_0,C,0.75,0.0,mf,96,LAI_YAI_LYDIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,430,adapted,Thai-Jazz fusion in Singora,Thai LAI_YAI mode with jazz LYDIAN harmony,LAI_YAI,LYDIAN,SWING_PATTERN
+fusion_2_1,D,0.5,0.5,mf,96,LAI_YAI_LYDIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,430,adapted,Thai-Jazz fusion in Singora,Thai LAI_YAI mode with jazz LYDIAN harmony,LAI_YAI,LYDIAN,SWING_PATTERN
+fusion_2_2,E,0.75,1.0,mf,96,LAI_YAI_LYDIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,430,adapted,Thai-Jazz fusion in Singora,Thai LAI_YAI mode with jazz LYDIAN harmony,LAI_YAI,LYDIAN,SWING_PATTERN
+fusion_2_3,F#,0.5,1.5,mf,96,LAI_YAI_LYDIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,430,adapted,Thai-Jazz fusion in Singora,Thai LAI_YAI mode with jazz LYDIAN harmony,LAI_YAI,LYDIAN,SWING_PATTERN
+fusion_2_4,G#,0.75,2.0,mf,96,LAI_YAI_LYDIAN,4/4,jazz_orchestra,balanced_fusion,Chapter 7,430,adapted,Thai-Jazz fusion in Singora,Thai LAI_YAI mode with jazz LYDIAN harmony,LAI_YAI,LYDIAN,SWING_PATTERN
+fusion_rhythm_0,C,1.5,0.0,mp,100,LAI_THANG_YAO_MAJOR,4/4,double_bass,balanced_fusion,Chapter 7,420,adapted,Thai rhythmic patterns in jazz context,Thai nathap cycles with jazz swing feel,Nathap propkai,Swing rhythm,NATHAP_PROPKAI
+fusion_rhythm_1,C,1.5,1.5,mp,100,LAI_THANG_YAO_MAJOR,4/4,double_bass,balanced_fusion,Chapter 7,428,adapted,Thai rhythmic patterns in jazz context,Thai nathap cycles with jazz swing feel,Nathap propkai,Swing rhythm,NATHAP_PROPKAI
+fusion_rhythm_2,C,1.5,3.0,mp,100,LAI_THANG_YAO_MAJOR,4/4,double_bass,balanced_fusion,Chapter 7,436,adapted,Thai rhythmic patterns in jazz context,Thai nathap cycles with jazz swing feel,Nathap propkai,Swing rhythm,NATHAP_PROPKAI
+composition_Buang-Suang_0,C,1.0,0.0,mp,72,LAI_TEAY_KLONG,4/4,ranad,traditional_dominant,Chapter 7,380,adapted,Original composition: Buang-Suang,Thai-Jazz fusion techniques in Buang-Suang,Traditional Thai elements,Modern jazz harmony,CHAN_SLOW
+composition_Buang-Suang_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG,4/4,saxophone,traditional_dominant,Chapter 7,381,adapted,Original composition: Buang-Suang,Thai-Jazz fusion techniques in Buang-Suang,Traditional Thai elements,Modern jazz harmony,SWING_PATTERN
+composition_Buang-Suang_2,E,0.75,1.0,f,120,LAI_TEAY_KLONG,4/4,jazz_orchestra,traditional_dominant,Chapter 7,382,adapted,Original composition: Buang-Suang,Thai-Jazz fusion techniques in Buang-Suang,Traditional Thai elements,Modern jazz harmony,CHING_PATTERN
+composition_Buang-Suang_3,F#,0.33,1.5,p,88,LAI_TEAY_KLONG,4/4,khaen,traditional_dominant,Chapter 7,383,adapted,Original composition: Buang-Suang,Thai-Jazz fusion techniques in Buang-Suang,Traditional Thai elements,Modern jazz harmony,NATHAP_PROPKAI
+composition_Phuen_Ban_0,C,1.0,0.0,mp,72,LAI_TEAY_KLONG,4/4,ranad,balanced_fusion,Chapter 7,385,adapted,Original composition: Phuen Ban,Thai-Jazz fusion techniques in Phuen Ban,Traditional Thai elements,Modern jazz harmony,CHAN_SLOW
+composition_Phuen_Ban_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG,4/4,saxophone,balanced_fusion,Chapter 7,386,adapted,Original composition: Phuen Ban,Thai-Jazz fusion techniques in Phuen Ban,Traditional Thai elements,Modern jazz harmony,SWING_PATTERN
+composition_Phuen_Ban_2,E,0.75,1.0,f,120,LAI_TEAY_KLONG,4/4,jazz_orchestra,balanced_fusion,Chapter 7,387,adapted,Original composition: Phuen Ban,Thai-Jazz fusion techniques in Phuen Ban,Traditional Thai elements,Modern jazz harmony,CHING_PATTERN
+composition_Phuen_Ban_3,F#,0.33,1.5,p,88,LAI_TEAY_KLONG,4/4,khaen,balanced_fusion,Chapter 7,388,adapted,Original composition: Phuen Ban,Thai-Jazz fusion techniques in Phuen Ban,Traditional Thai elements,Modern jazz harmony,NATHAP_PROPKAI
+composition_Samniang_Jin_0,C,1.0,0.0,mp,72,LAI_TEAY_KLONG,4/4,ranad,balanced_fusion,Chapter 7,390,adapted,Original composition: Samniang Jin,Thai-Jazz fusion techniques in Samniang Jin,Traditional Thai elements,Modern jazz harmony,CHAN_SLOW
+composition_Samniang_Jin_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG,4/4,saxophone,balanced_fusion,Chapter 7,391,adapted,Original composition: Samniang Jin,Thai-Jazz fusion techniques in Samniang Jin,Traditional Thai elements,Modern jazz harmony,SWING_PATTERN
+composition_Samniang_Jin_2,E,0.75,1.0,f,120,LAI_TEAY_KLONG,4/4,jazz_orchestra,balanced_fusion,Chapter 7,392,adapted,Original composition: Samniang Jin,Thai-Jazz fusion techniques in Samniang Jin,Traditional Thai elements,Modern jazz harmony,CHING_PATTERN
+composition_Samniang_Jin_3,F#,0.33,1.5,p,88,LAI_TEAY_KLONG,4/4,khaen,balanced_fusion,Chapter 7,393,adapted,Original composition: Samniang Jin,Thai-Jazz fusion techniques in Samniang Jin,Traditional Thai elements,Modern jazz harmony,NATHAP_PROPKAI
+composition_Mekong_0,C,1.0,0.0,mp,72,LAI_TEAY_KLONG,4/4,ranad,traditional_dominant,Chapter 7,395,adapted,Original composition: Mekong,Thai-Jazz fusion techniques in Mekong,Traditional Thai elements,Modern jazz harmony,CHAN_SLOW
+composition_Mekong_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG,4/4,saxophone,traditional_dominant,Chapter 7,396,adapted,Original composition: Mekong,Thai-Jazz fusion techniques in Mekong,Traditional Thai elements,Modern jazz harmony,SWING_PATTERN
+composition_Mekong_2,E,0.75,1.0,f,120,LAI_TEAY_KLONG,4/4,jazz_orchestra,traditional_dominant,Chapter 7,397,adapted,Original composition: Mekong,Thai-Jazz fusion techniques in Mekong,Traditional Thai elements,Modern jazz harmony,CHING_PATTERN
+composition_Mekong_3,F#,0.33,1.5,p,88,LAI_TEAY_KLONG,4/4,khaen,traditional_dominant,Chapter 7,398,adapted,Original composition: Mekong,Thai-Jazz fusion techniques in Mekong,Traditional Thai elements,Modern jazz harmony,NATHAP_PROPKAI
+composition_Singora_0,C,1.0,0.0,mp,72,LAI_TEAY_KLONG,4/4,ranad,jazz_dominant,Chapter 7,400,adapted,Original composition: Singora,Thai-Jazz fusion techniques in Singora,Traditional Thai elements,Modern jazz harmony,CHAN_SLOW
+composition_Singora_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG,4/4,saxophone,jazz_dominant,Chapter 7,401,adapted,Original composition: Singora,Thai-Jazz fusion techniques in Singora,Traditional Thai elements,Modern jazz harmony,SWING_PATTERN
+composition_Singora_2,E,0.75,1.0,f,120,LAI_TEAY_KLONG,4/4,jazz_orchestra,jazz_dominant,Chapter 7,402,adapted,Original composition: Singora,Thai-Jazz fusion techniques in Singora,Traditional Thai elements,Modern jazz harmony,CHING_PATTERN
+composition_Singora_3,F#,0.33,1.5,p,88,LAI_TEAY_KLONG,4/4,khaen,jazz_dominant,Chapter 7,403,adapted,Original composition: Singora,Thai-Jazz fusion techniques in Singora,Traditional Thai elements,Modern jazz harmony,NATHAP_PROPKAI
+composition_Wiang_Haeng_0,C,1.0,0.0,mp,72,LAI_TEAY_KLONG,4/4,ranad,balanced_fusion,Chapter 7,405,adapted,Original composition: Wiang Haeng,Thai-Jazz fusion techniques in Wiang Haeng,Traditional Thai elements,Modern jazz harmony,CHAN_SLOW
+composition_Wiang_Haeng_1,D,0.5,0.5,mf,96,LAI_TEAY_KLONG,4/4,saxophone,balanced_fusion,Chapter 7,406,adapted,Original composition: Wiang Haeng,Thai-Jazz fusion techniques in Wiang Haeng,Traditional Thai elements,Modern jazz harmony,SWING_PATTERN
+composition_Wiang_Haeng_2,E,0.75,1.0,f,120,LAI_TEAY_KLONG,4/4,jazz_orchestra,balanced_fusion,Chapter 7,407,adapted,Original composition: Wiang Haeng,Thai-Jazz fusion techniques in Wiang Haeng,Traditional Thai elements,Modern jazz harmony,CHING_PATTERN
+composition_Wiang_Haeng_3,F#,0.33,1.5,p,88,LAI_TEAY_KLONG,4/4,khaen,balanced_fusion,Chapter 7,408,adapted,Original composition: Wiang Haeng,Thai-Jazz fusion techniques in Wiang Haeng,Traditional Thai elements,Modern jazz harmony,NATHAP_PROPKAI

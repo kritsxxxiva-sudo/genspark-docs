@@ -1,0 +1,885 @@
+{
+  "chapter_number": 1,
+  "title": "INTRODUCTION",
+  "content": [
+    {
+      "page_number": 6,
+      "text": "TABLE OF CONTENTS\nABSTRACT iii\nACKNOWLEDGEMENTS iv\nTABLE OF CONTENTS vi\nTABLE OF FIGURES ix\nNOTE ON TRANSLITERATION xiv\nCHAPTER 1: INTRODUCTION 1\n1.1 THE PURPOSE OF STUDY 1\n1.2 HISTORICAL PRECEDENTS FOR CROSS-CULTURAL JAZZ COMPOSITIONS 2\n1.3 RESEARCH METHODOLOGY 5\n1.4 CREATIVE PROCESS 8\n1.5 THESIS STRUCTURE 9\n1.6 KEY TERMS 12\n1.7 PERSONAL STATEMENT 14\nCHAPER 2: CROSS-CULTURAL PERSPECTIVES IN JAZZ: A REVIEW OF\nRELATED LITERATURE 17\n2.1 INTRODUCTION 17\n2.2 A REVIEW OF CROSS-CULTURAL JAZZ ORCHESTRA LITERATURE 18\n2.3 A CASE STUDY OF CROSS-CULTURAL JAZZ PROJECTS IN ASIA 23\n2.4 A SURVEY OF CROSS-CULTURAL COMPOSITION STUDIES IN THAILAND 25\n2.5 AN OVERVIEW OF RELATED THAI MUSIC STUDIES 31\n2.6 SUMMARY AND CONCLUSION 35\nCHAPER 3: IDENTIFYING MUSICAL ELEMENTS OF DONTRI THAI\nDOEM (THAI CLASSICAL MUSIC) 38\n3.1 INTRODUCTION 38\n3.2 COSMOPOLITAN MUSICAL CULTURES IN SIAMESE KINGDOMS (CA. 1200–YEAR)\nSIAMESE KINGDOM 39\nMUSICAL TRANSCULTURATION 41\nTHE MODERN THAI NATION 43\n3.2 THAI CLASSICAL MUSIC (DONTRI"
+    },
+    {
+      "page_number": 7,
+      "text": "TABLE OF CONTENTS\nCOMPOSITIONAL TECHNIQUES 66\n3.3 PRELIMINARY COMPOSITIONS 75\n3.4 SACRED CEREMONIES 77\n3.5 SUMMARY AND CONCLUSION 79\nCHAPTER 4: INVESTIGATING THE MUSICAL ASPECTS OF DONTRI ISAN\nNUEA (TRADITIONAL MUSIC OF NORTHEAST THAILAND) 80\n4.1 INTRODUCTION 80\n4.2 PITCH AND INSTRUMENTS\nKHAEN 82\nPHIN 84\nPONG LANG 86\nKLONG HANG (LONG TAIL DRUMS) AND MISCELLANEOUS 89\n4.3 MUSICAL ELEMENTS\nLAI 90\nA KHAEN SOLO TRANSCRIPTION OF “LAI TEAY KLONG” PERFORMED BY\nSOMBAT SIMLAH 96\n4.4 PRELIMINARY COMPOSITIONS 100\n4.5 MAWLUM 105\n4.6 SUMMARY AND CONCLUSION 107\nCHAPTER 5: EXAMINING THE MUSICAL FEATURE OF DONTRI PAKTAI\n(TRADITIONAL MUSIC OF SOUTHERN THAILAND) 109\n5.1 INTRODUCTION 109\n5.2 NORA 110\nPI NORA 111\nKHUEN HUA PI TECHNIQUE 112\nTHAP 114\nKLONG, MONG, AND CHING 115\nNORA REPERTOIRES AND PERFORMANCE METHODS 118\n5.3 A PROTOTYPE COMPOSITION 123\n5.4 RONG NGENG 125\nMUSICAL INSTRUMENTS AND TEXTURE 128\nRHYTHMIC PATTERNS 130\nRONG NGENG COMPOSITIONS 134\n5.5 A PROTOTYPE COMPOSITION 137\n5.6 SUMMARY AND CONCL"
+    },
+    {
+      "page_number": 8,
+      "text": "TABLE OF CONTENTS\nKHAP SAW 146\nSALO PIN 152\n6.4 PRELIMINARY COMPOSITIONS 155\n6.5 SUMMARY AND CONCLUSION 158\nCHAPTER 7: JAZZ ORCHESTRA PORTRAITS OF THAILAND 160\n7.1 INTRODUCTION 160\n7.2 COMPOSITIONS INSPIRED BY THAI CLASSICAL MUSIC\n“BUANG-SUANG” (“DEITY WORSHIP”) 162\n“PHUEN BAN” (“VILLAGE SONG”) 171\n“SAMNIANG JIN” (“PORCELAIN”) 178\n“PATCHIM”(“EPILOGUE”) 185\n7.3 COMPOSITIONS INSPIRED BY DONTRI ISAN NUEA\n“MEKONG” (“RIVER OF SOULS”) 192\n7.4 COMPOSITIONS INSPIRED BY DONTRI PAKTAI\n“SINGORA” (“DANCE OF KINNARI”) 215\n7.5 COMPOSITIONS INSPIRED BY DONTRI PAKNUEA\n“WIANG HAENG” (“THE NORTHERN RHAPSODY) 239\n7.6 CONCLUSION 259\nCHAPTER 8 CONCLUSION 262\n8.1 ARTISTIC EXPERIENCES 262\n8.2 DEFINING AN ARTISTIC POSITION 266\n8.3 FUTURE WORK AND CONCLUSION 268\nBIBLIOGRAPHY 270\nAPPENDIX A: LEADSHEETS OF PRELIMINARY WORKS AND\nTRANSCRIPTIONS 279\nAPPENDIX B: INTERVIEWS 303\nAPPENDIX C: TRANSCRIPTION MIDI RECORDINGS 312\nAPPENDIX D: SCORES OF JAZZ ORCHESTRA PORTRAITS OF THAILAND\n315\nviii"
+    },
+    {
+      "page_number": 9,
+      "text": "TABLE OF FIGURES\nFigure 3.1: “Rabam Sukhothai.” 50\nFigure 3.2: “Soi Sang Dang.” 50\nFigure 3.3: “Lao Somdej.” 51\nFigure 3.4: “Saen Kham Nung.” 51\nFigure 3.5: A collection of specific melodic patterns 52\nFigure 3.6: “A Siamese Medley.” 54\nFigure 3.7: Plae thamnong techniques. 57\nFigure 3.8: Plae thamnong techniques of thang ranad and pi nai. 58\nFigure 3.9: Jangwa ching patterns. 61\nFigure 3.10: Nathap propkai. 62\nFigure 3.11: Nathap song mai. 64\nFigure 3.12: The adaption of nathap propkai sam chan to the drum set. 64\nFigure 3.13: Electric bass part inspired by nathap song mai chan dio. 65\nFigure 3.14. Rhythmic adaption of nathap song mai song chan 65\nFigure 3.15: Rhythm of nathap propkai chan dio employed in the piano part. 66\nFigure 3.16: Melodic and rhythmic augmentation and diminution techniques. 68\nFigure 3.17: Thang plien (melodic variations). 70\nFigure 3.18: Luk mot of “Khaek Toi Moh.” 71\nFigure 3.19: Luk yon, with target pitches circled in red. 71\nFigure 3.20: Wa Dok section of “T"
+    },
+    {
+      "page_number": 10,
+      "text": "TABLE OF FIGURES\nFigure 4.6: Lai thang yao and lai thang san. 91\nFigure 4.7: Buahong Phajung’s performance of lai se. 93\nFigure 4.8: Bass improvisation of lai yai by the author. 95\nFigure 4.9: The A section of “Lai Teay Khong.” 96\nFigure 4.10: The B section of “Lai Teay Khong.” 97\nFigure 4.11: The C and D sections of “Lai Teay Khong.” 98\nFigure 4.12: The E, F, G and H sections of “Lai Teay Khong.” 99\nFigure 4.13: Arrangement of “Lai Lom Phat Phrao.” 101\nFigure 4.14: “Lai Nok Sai Bin Kham Thung’s arrangement. 103\nFigure 4.15: “Lai Teay Khong”’s arrangement. 104\nFigure 5.1: Khuen hua pi technique. 114\nFigure 5.2: Four rhythmic patterns employed in nora performances. 118\nFigure 5.3: “Chak bai.” 121\nFigure 5.4: “Sot Soi” pattern. 121\nFigure 5.5: “Patcha.” 122\nFigure 5.6: “Manora.” 124\nFigure 5.7: Selection from “Oh Sa Loma.” 129\nFigure 5.8: Fundamental rhythmic patterns of rong ngeng tanyong. 131\nFigure 5.9: Rhythmic pattern in southeastern rong ngeng performances. 133\nFigure 5.10: “Lenang"
+    },
+    {
+      "page_number": 11,
+      "text": "TABLE OF FIGURES\nFigure 7.2: Excerpt from “Buang-Suang,” mm. 73-78. 167\nFigure 7.3: Excerpt from “Buang-Suang” mm. 107–118. 168\nFigure 7.4: Excerpt from “Buang-Suang” mm. 130–137. 168\nFigure 7.5: Excerpt from “Buang-Suang” mm. 120–124. 169\nFigure 7.6: Excerpt from “Buang-Suang,” mm. 142–145. 170\nFigure 7.7: The first thematic melodies of “Phuen Ban.” 174\nFigure 7.8: Piano solo from “Phuen Ban” mimicking thang dio ranad ek. 175\nFigure 7.9: Trumpet soli from “Phuen Ban.” 176\nFigure 7.10: The melodic adaptation of “Khmer Liep Nakhon.” 177\nFigure 7.11: The melodic rendition of “Khmer Phuang.” 177\nFigure 7.12: Excerpt from “Phuen Ban.” mm.273-277. 178\nFigure 7.13. An example of the musical texture of polyphonic stratification 182\nFigure 7.14: The utilization of “luk lo, luk kut” in “Samniang Jin.” 183\nFigure 7.15: The imitation of ti kep techniques employed in “Samniang Jin.” 183\nFigure 7.16: The use of ti kep techniques in the climax of “Samniang Jin.” 184\nFigure 7.17: Four melodic pattern"
+    },
+    {
+      "page_number": 12,
+      "text": "TABLE OF FIGURES\nFigure 7.35: The melodic interpretation of “Lao Duang Duen.” 212\nFigure 7.36: The final section of “Mekong.” 213\nFigure 7.37: The outro section of “Mekong.” 221\nFigure 7.38: The bass part of “Singora.” 221\nFigure 7.39: The chord progressions of the first monologue in “Singora.” 222\nFigure 7.40: The application of the lagu dua rhythmic pattern. 223\nFigure 7.41: Compositional techniques employed in the B section of “Singora.” 224\nFigure 7.42: The original melody of “Tari Kipas.” 225\nFigure 7.43: The adaption of the “Tari Kipas” melody in “Singora.” 225\nFigure 7.44: The melody in mm.69-76, from “Singora.” 226\nFigure 7.45: The “Sot Soi” pattern in mm.79-84 of “Singora.” 227\nFigure 7.46: The “Sot Soi” pattern composed for the vocal part of “Singora.” 227\nFigure 7.47: The first climax of “Singora.” 228\nFigure 7.48: The melody in the E section of “Singora.” 229\nFigure 7.49: The imitation of mong performance. 230\nFigure 7.50: The recapitulation of the “Tari Kipas.” 230\nFigure "
+    },
+    {
+      "page_number": 13,
+      "text": "TABLE OF FIGURES\nFigure 7.68: The melodic lines applied in the D section. 252\nFigure 7.69: An example of the rhythmic density in the D section. 253\nFigure 7.70: The melody of “Selemao.” 253\nFigure 7.71: My arrangement of the melody of “Selemao.” 254\nFigure 7.72: E section of “the Northern Rhapsody.” 255\nFigure 7.73: The first improvisation section of “The Northern Rhapsody.” 256\nFigure 7.74: The second improvisation section of “The Northern Rhapsody.” 257\nFigure 7.75: The final section of “The Northern Rhapsody.” 258\nxiii"
+    },
+    {
+      "page_number": 14,
+      "text": "NOTES ON TRANSLITERATION\nI employ the Royal General Methodology of Transcription (RTGS) established by the Royal\nInstitute of Thailand to transliterate most Thai words in this dissertation. Some words, such\nas ngiew (เงีย% ว) or luk leuam (ลูกเหลื.อม), are difficult to appropriately Romanize. In these cases, I\nprovide readers with the original Thai script so that the readers can further explore their\ndefinitions. I use common transliterations of music terms that do not depart from the RTGS\nsystem, such as jin (จีน) instead of chin, or jawang (จังหวะ) instead of chawang. This results in\ninconsistent Romanization throughout this dissertation, but using common transliterations\nof music terms assists both readers already familiar with those transliterations, and those\nwishing to learn more about Thai music concepts from existing research.\nBelow are the standard Romanization practices of the RTGS system:\nCONSONANTS\nThai Romanized character Example\nConsonant\ninitial final\nก k k กา = ka, นก ="
+    },
+    {
+      "page_number": 15,
+      "text": "NOTES ON TRANSLITERATION\nณ น n n นาฎศิลป์ = natasin, สากล =\nsakon\nบ b p บงั%ไฟ = bangfai, ฉาบ = chap\nป p p ปี.พาทย ์ = piphat\nผ พ ภ ph p พิณ = phin\nฝ ฟ f p ฟองนํา% = fong namm\nม m m หมอลํา = mawlum\nร r n ระนาด = ranad\nล ฬ l n ลาว = lao\nว w วง = wong\nห ฮ h โหมโรง = homrong\nอ o องค์= ong\nVOWELS\nThai Vowel Romanized character Example\nอะ อา a หน้าพาทย์ = naphat\nอิ อี i ปี. = pi\nอึ อื ue คลื.น = khluen\nอุ อู u ครู = khru\nเอะ เอ e เย็น = yen\nแอะ แอ ae แสน = saen\nโอะ โอ o โล้ = lo\nเอาะ ออ aw ซอ = saw\nเออะ เออ oe ดําเนิน = damnoen\nเอียะ เอีย ia เสียง = siang\nเอือะ เอือ uea เดือน = duean\nอวั ะ อวั ua ตวั = tua\nไอ ใอ อยั ai ใน =nai\nxv"
+    }
+  ],
+  "musical_concepts": [
+    "MusicalConcept(concept='jazz orchestra', category='technique/style', cultural_origin='jazz', description='Jazz musical element: jazz orchestra', page_reference='page_6')",
+    "MusicalConcept(concept='cross-cultural', category='methodology', cultural_origin='hybrid', description='Hybridization technique: cross-cultural', page_reference='page_6')",
+    "MusicalConcept(concept='khaen', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: khaen', page_reference='page_7')",
+    "MusicalConcept(concept='phin', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: phin', page_reference='page_7')",
+    "MusicalConcept(concept='sueng', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: sueng', page_reference='page_7')",
+    "MusicalConcept(concept='pi', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: pi', page_reference='page_7')",
+    "MusicalConcept(concept='solo', category='technique/style', cultural_origin='jazz', description='Jazz musical element: solo', page_reference='page_7')",
+    "MusicalConcept(concept='jazz orchestra', category='technique/style', cultural_origin='jazz', description='Jazz musical element: jazz orchestra', page_reference='page_8')",
+    "MusicalConcept(concept='khaen', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: khaen', page_reference='page_9')",
+    "MusicalConcept(concept='pi', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: pi', page_reference='page_9')",
+    "MusicalConcept(concept='arrangement', category='technique/style', cultural_origin='jazz', description='Jazz musical element: arrangement', page_reference='page_9')",
+    "MusicalConcept(concept='pi', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: pi', page_reference='page_10')",
+    "MusicalConcept(concept='improvisation', category='technique/style', cultural_origin='jazz', description='Jazz musical element: improvisation', page_reference='page_10')",
+    "MusicalConcept(concept='arrangement', category='technique/style', cultural_origin='jazz', description='Jazz musical element: arrangement', page_reference='page_10')",
+    "MusicalConcept(concept='khaen', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: khaen', page_reference='page_11')",
+    "MusicalConcept(concept='phin', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: phin', page_reference='page_11')",
+    "MusicalConcept(concept='solo', category='technique/style', cultural_origin='jazz', description='Jazz musical element: solo', page_reference='page_11')",
+    "MusicalConcept(concept='adaptation', category='methodology', cultural_origin='hybrid', description='Hybridization technique: adaptation', page_reference='page_11')",
+    "MusicalConcept(concept='sueng', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: sueng', page_reference='page_12')",
+    "MusicalConcept(concept='improvisation', category='technique/style', cultural_origin='jazz', description='Jazz musical element: improvisation', page_reference='page_13')",
+    "MusicalConcept(concept='arrangement', category='technique/style', cultural_origin='jazz', description='Jazz musical element: arrangement', page_reference='page_13')",
+    "MusicalConcept(concept='piphat', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: piphat', page_reference='page_15')",
+    "MusicalConcept(concept='phin', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: phin', page_reference='page_15')",
+    "MusicalConcept(concept='pi', category='instrument/cultural', cultural_origin='thai', description='Thai traditional musical element: pi', page_reference='page_15')"
+  ],
+  "qa_pairs": [],
+  "musical_examples": [
+    {
+      "type": "Figure",
+      "number": "3.1",
+      "page": 9,
+      "description": "Figure 3.1 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.2",
+      "page": 9,
+      "description": "Figure 3.2 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.3",
+      "page": 9,
+      "description": "Figure 3.3 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.4",
+      "page": 9,
+      "description": "Figure 3.4 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.5",
+      "page": 9,
+      "description": "Figure 3.5 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.6",
+      "page": 9,
+      "description": "Figure 3.6 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.7",
+      "page": 9,
+      "description": "Figure 3.7 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.8",
+      "page": 9,
+      "description": "Figure 3.8 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.9",
+      "page": 9,
+      "description": "Figure 3.9 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.10",
+      "page": 9,
+      "description": "Figure 3.10 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.11",
+      "page": 9,
+      "description": "Figure 3.11 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.12",
+      "page": 9,
+      "description": "Figure 3.12 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.13",
+      "page": 9,
+      "description": "Figure 3.13 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.14",
+      "page": 9,
+      "description": "Figure 3.14 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.15",
+      "page": 9,
+      "description": "Figure 3.15 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.16",
+      "page": 9,
+      "description": "Figure 3.16 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.17",
+      "page": 9,
+      "description": "Figure 3.17 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.18",
+      "page": 9,
+      "description": "Figure 3.18 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.19",
+      "page": 9,
+      "description": "Figure 3.19 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.20",
+      "page": 9,
+      "description": "Figure 3.20 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.21",
+      "page": 9,
+      "description": "Figure 3.21 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.22",
+      "page": 9,
+      "description": "Figure 3.22 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.23",
+      "page": 9,
+      "description": "Figure 3.23 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.24",
+      "page": 9,
+      "description": "Figure 3.24 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.25",
+      "page": 9,
+      "description": "Figure 3.25 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "3.26",
+      "page": 9,
+      "description": "Figure 3.26 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.1",
+      "page": 9,
+      "description": "Figure 4.1 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.2",
+      "page": 9,
+      "description": "Figure 4.2 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.3",
+      "page": 9,
+      "description": "Figure 4.3 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.4",
+      "page": 9,
+      "description": "Figure 4.4 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.5",
+      "page": 9,
+      "description": "Figure 4.5 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.6",
+      "page": 10,
+      "description": "Figure 4.6 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.7",
+      "page": 10,
+      "description": "Figure 4.7 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.8",
+      "page": 10,
+      "description": "Figure 4.8 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.9",
+      "page": 10,
+      "description": "Figure 4.9 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.10",
+      "page": 10,
+      "description": "Figure 4.10 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.11",
+      "page": 10,
+      "description": "Figure 4.11 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.12",
+      "page": 10,
+      "description": "Figure 4.12 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.13",
+      "page": 10,
+      "description": "Figure 4.13 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.14",
+      "page": 10,
+      "description": "Figure 4.14 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "4.15",
+      "page": 10,
+      "description": "Figure 4.15 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.1",
+      "page": 10,
+      "description": "Figure 5.1 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.2",
+      "page": 10,
+      "description": "Figure 5.2 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.3",
+      "page": 10,
+      "description": "Figure 5.3 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.4",
+      "page": 10,
+      "description": "Figure 5.4 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.5",
+      "page": 10,
+      "description": "Figure 5.5 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.6",
+      "page": 10,
+      "description": "Figure 5.6 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.7",
+      "page": 10,
+      "description": "Figure 5.7 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.8",
+      "page": 10,
+      "description": "Figure 5.8 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.9",
+      "page": 10,
+      "description": "Figure 5.9 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.10",
+      "page": 10,
+      "description": "Figure 5.10 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.11",
+      "page": 10,
+      "description": "Figure 5.11 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "5.12",
+      "page": 10,
+      "description": "Figure 5.12 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.1",
+      "page": 10,
+      "description": "Figure 6.1 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.2",
+      "page": 10,
+      "description": "Figure 6.2 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.3",
+      "page": 10,
+      "description": "Figure 6.3 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.4",
+      "page": 10,
+      "description": "Figure 6.4 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.5",
+      "page": 10,
+      "description": "Figure 6.5 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.6",
+      "page": 10,
+      "description": "Figure 6.6 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "6.7",
+      "page": 10,
+      "description": "Figure 6.7 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.1",
+      "page": 10,
+      "description": "Figure 7.1 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.2",
+      "page": 11,
+      "description": "Figure 7.2 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.3",
+      "page": 11,
+      "description": "Figure 7.3 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.4",
+      "page": 11,
+      "description": "Figure 7.4 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.5",
+      "page": 11,
+      "description": "Figure 7.5 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.6",
+      "page": 11,
+      "description": "Figure 7.6 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.7",
+      "page": 11,
+      "description": "Figure 7.7 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.8",
+      "page": 11,
+      "description": "Figure 7.8 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.9",
+      "page": 11,
+      "description": "Figure 7.9 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.10",
+      "page": 11,
+      "description": "Figure 7.10 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.11",
+      "page": 11,
+      "description": "Figure 7.11 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.12",
+      "page": 11,
+      "description": "Figure 7.12 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.13",
+      "page": 11,
+      "description": "Figure 7.13 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.14",
+      "page": 11,
+      "description": "Figure 7.14 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.15",
+      "page": 11,
+      "description": "Figure 7.15 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.16",
+      "page": 11,
+      "description": "Figure 7.16 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.17",
+      "page": 11,
+      "description": "Figure 7.17 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.18",
+      "page": 11,
+      "description": "Figure 7.18 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.19",
+      "page": 11,
+      "description": "Figure 7.19 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.20",
+      "page": 11,
+      "description": "Figure 7.20 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.21",
+      "page": 11,
+      "description": "Figure 7.21 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.22",
+      "page": 11,
+      "description": "Figure 7.22 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.23",
+      "page": 11,
+      "description": "Figure 7.23 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.24",
+      "page": 11,
+      "description": "Figure 7.24 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.25",
+      "page": 11,
+      "description": "Figure 7.25 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.26",
+      "page": 11,
+      "description": "Figure 7.26 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.27",
+      "page": 11,
+      "description": "Figure 7.27 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.28",
+      "page": 11,
+      "description": "Figure 7.28 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.29",
+      "page": 11,
+      "description": "Figure 7.29 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.30",
+      "page": 11,
+      "description": "Figure 7.30 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.31",
+      "page": 11,
+      "description": "Figure 7.31 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.32",
+      "page": 11,
+      "description": "Figure 7.32 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.33",
+      "page": 11,
+      "description": "Figure 7.33 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.34",
+      "page": 11,
+      "description": "Figure 7.34 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.35",
+      "page": 12,
+      "description": "Figure 7.35 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.36",
+      "page": 12,
+      "description": "Figure 7.36 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.37",
+      "page": 12,
+      "description": "Figure 7.37 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.38",
+      "page": 12,
+      "description": "Figure 7.38 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.39",
+      "page": 12,
+      "description": "Figure 7.39 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.40",
+      "page": 12,
+      "description": "Figure 7.40 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.41",
+      "page": 12,
+      "description": "Figure 7.41 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.42",
+      "page": 12,
+      "description": "Figure 7.42 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.43",
+      "page": 12,
+      "description": "Figure 7.43 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.44",
+      "page": 12,
+      "description": "Figure 7.44 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.45",
+      "page": 12,
+      "description": "Figure 7.45 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.46",
+      "page": 12,
+      "description": "Figure 7.46 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.47",
+      "page": 12,
+      "description": "Figure 7.47 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.48",
+      "page": 12,
+      "description": "Figure 7.48 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.49",
+      "page": 12,
+      "description": "Figure 7.49 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.50",
+      "page": 12,
+      "description": "Figure 7.50 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.51",
+      "page": 12,
+      "description": "Figure 7.51 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.52",
+      "page": 12,
+      "description": "Figure 7.52 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.53",
+      "page": 12,
+      "description": "Figure 7.53 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.54",
+      "page": 12,
+      "description": "Figure 7.54 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.55",
+      "page": 12,
+      "description": "Figure 7.55 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.56",
+      "page": 12,
+      "description": "Figure 7.56 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.57",
+      "page": 12,
+      "description": "Figure 7.57 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.58",
+      "page": 12,
+      "description": "Figure 7.58 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.59",
+      "page": 12,
+      "description": "Figure 7.59 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.60",
+      "page": 12,
+      "description": "Figure 7.60 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.61",
+      "page": 12,
+      "description": "Figure 7.61 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.62",
+      "page": 12,
+      "description": "Figure 7.62 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.63",
+      "page": 12,
+      "description": "Figure 7.63 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.64",
+      "page": 12,
+      "description": "Figure 7.64 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.65",
+      "page": 12,
+      "description": "Figure 7.65 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.66",
+      "page": 12,
+      "description": "Figure 7.66 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.67",
+      "page": 12,
+      "description": "Figure 7.67 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.68",
+      "page": 13,
+      "description": "Figure 7.68 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.69",
+      "page": 13,
+      "description": "Figure 7.69 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.70",
+      "page": 13,
+      "description": "Figure 7.70 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.71",
+      "page": 13,
+      "description": "Figure 7.71 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.72",
+      "page": 13,
+      "description": "Figure 7.72 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.73",
+      "page": 13,
+      "description": "Figure 7.73 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.74",
+      "page": 13,
+      "description": "Figure 7.74 referenced"
+    },
+    {
+      "type": "Figure",
+      "number": "7.75",
+      "page": 13,
+      "description": "Figure 7.75 referenced"
+    }
+  ]
+}
